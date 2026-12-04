@@ -82,3 +82,15 @@
   aspect-ratio: 4 / 3;
   object-fit: contain;
 }
+
+@media (max-width: 900px) {
+  .hero-content { grid-template-columns: minmax(0, 1fr); }
+  .hero h1 { max-width: 15ch; }
+  .hero-image { max-width: 42rem; margin-inline: auto; }
+  .hero::before { inset: 49% -42% -45% 21%; }
+  .hero::after { transform: none; }
+}
+
+@media (max-width: 420px) {
+  .hero-actions .btn { flex: 1 1 100%; }
+}

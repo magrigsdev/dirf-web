@@ -9,8 +9,9 @@ import Footer from './Footer.jsx'
 export default function Home() {
   return (
     <>
+      <a className="skip-link" href="#contenu">Aller au contenu</a>
       <Header />
-      <main>
+      <main id="contenu" tabIndex={-1}>
         <Hero />
         <Services />
         <Methodology />
