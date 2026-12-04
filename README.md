@@ -1,16 +1,38 @@
-# React + Vite
+# DIRF Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site vitrine en français dédié aux prestations d’audit web de DIRF.
 
-Currently, two official plugins are available:
+## Démarrage
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Utiliser Node.js 22.12 ou supérieur dans la série 22, ou une version LTS plus récente.
 
-## React Compiler
+```sh
+npm ci
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Ouvrir l’URL locale affichée par Vite.
 
-## Expanding the ESLint configuration
+## Vérification
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```sh
+npm run lint
+node --test tests/home.test.js
+npm run build
+npm run preview
+```
+
+Les tests couvrent les ancres, le menu, les prestations et les champs obligatoires. Dans le navigateur, vérifier aussi la fermeture du menu avec Échap et le téléchargement d’un brief depuis le formulaire. Le build statique est disponible dans `dist/`.
+
+## Organisation
+
+| Dossier | Contenu |
+| --- | --- |
+| `src/components/` | Page d’accueil et composants réutilisables |
+| `src/sections/` | Accueil, prestations, méthodologie, à propos et contact |
+| `src/data/` | Navigation, textes, expertises et étapes d’audit |
+| `src/styles/` | Variables et styles globaux ou spécifiques aux composants |
+| `tests/` | Tests de rendu et de navigation |
+| `output/pdf/` | Guide de préparation à l’entretien |
+
+Le formulaire génère le brief dans le navigateur. Le visiteur transmet le fichier téléchargé à son interlocuteur.
