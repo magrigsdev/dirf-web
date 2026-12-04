@@ -1,0 +1,15 @@
+.footer {
+  padding: 2rem 0;
+  color: #fff;
+  background: var(--color-primary);
+}
+
+.footer-content,
+.footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .85rem 1.5rem;
+}
+
+.footer-content { justify-content: space-between; }
+.footer a:hover { text-decoration: underline; }
