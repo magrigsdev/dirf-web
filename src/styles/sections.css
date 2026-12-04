@@ -29,3 +29,15 @@ main h2 {
 .section-card h3 { margin: 0 0 .45rem; }
 .section-card p { margin: 0; }
 .section-tint { background: var(--color-surface); }
+
+.method-steps {
+  list-style-position: inside;
+}
+
+.method-steps li::marker {
+  color: var(--color-accent-text);
+  font-weight: 750;
+}
+
+.method-steps h3 { display: inline; }
+.method-steps p { margin-top: .45rem; }
