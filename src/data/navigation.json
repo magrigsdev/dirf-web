@@ -1,0 +1,9 @@
+{
+  "menu": [
+    { "id": 1, "label": "Accueil", "href": "#accueil" },
+    { "id": 2, "label": "Services", "href": "#services" },
+    { "id": 3, "label": "Méthodologie", "href": "#methodologie" },
+    { "id": 4, "label": "À propos", "href": "#a-propos" },
+    { "id": 5, "label": "Contact", "href": "#contact" }
+  ]
+}
