@@ -3,65 +3,85 @@
   top: 0;
   z-index: 10;
   background: #fff;
-  border-bottom: 1px solid #dce8f5;
+  border-bottom: 1px solid #dfe5ed;
 }
-
 .header-content {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 76px;
-  gap: 1.5rem;
+  min-height: 100px;
+  gap: 2rem;
 }
-
-.header-logo {
+.header-brand {
   display: block;
-  width: 140px;
+  flex-shrink: 0;
+  width: 150px;
+  height: 56px;
+  overflow: hidden;
+  position: relative;
 }
-
+.header-logo {
+  position: absolute;
+  width: 278px;
+  max-width: none;
+  left: -64px;
+  top: -44px;
+}
 .header-nav {
   display: flex;
   align-items: center;
-  gap: clamp(1rem, 3vw, 2rem);
-  font-weight: 650;
+  gap: clamp(1.25rem, 3vw, 3rem);
+  font-weight: 500;
 }
-
-.header-nav a:hover { text-decoration: underline; }
-
-.header-nav a:last-child {
-  padding: .55rem 1.15rem;
-  border-radius: var(--border-radius);
-  background: var(--color-primary);
+.header-nav a {
+  transition: color .15s ease;
+}
+.header-nav a:hover {
+  color: #a94800;
+}
+.header-nav .header-audit {
+  padding: .85rem 1.65rem;
+  margin-left: clamp(0rem, 3vw, 3rem);
+  border-radius: 12px;
+  background: #0b213a;
+  color: #fff;
+  font-weight: 650;
+  text-align: center;
+}
+.header-nav .header-audit:hover {
+  background: #173a5d;
   color: #fff;
 }
-
 .menu-toggle {
   display: none;
   padding: .7rem;
   border: 0;
-  border-radius: var(--border-radius);
-  background: var(--color-surface);
-  color: var(--color-primary);
+  border-radius: 8px;
+  background: #f5f7fa;
+  color: #0b213a;
   cursor: pointer;
 }
-
-@media (max-width: 760px) {
+@media (max-width: 800px) {
+  .header-content { min-height: 80px; }
   .menu-toggle { display: inline-flex; }
-
   .header-nav {
     display: none;
     position: absolute;
     inset: 100% 0 auto;
-    max-height: calc(100dvh - 76px);
+    max-height: calc(100dvh - 80px);
     overflow: auto;
     padding: 1rem 5% 1.5rem;
     gap: .5rem;
     flex-direction: column;
     align-items: stretch;
     background: #fff;
-    box-shadow: 0 12px 24px #09264520;
+    border-bottom: 1px solid #dfe5ed;
+    box-shadow: 0 12px 24px #09264512;
   }
-
   .header-nav.open { display: flex; }
-  .header-nav a { padding: .6rem 1rem; }
+  .header-nav a { padding: .75rem 1rem; }
+  .header-nav .header-audit { margin-left: 0; margin-top: .5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .header-nav a { transition: none; }
 }

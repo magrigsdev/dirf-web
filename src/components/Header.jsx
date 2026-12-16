@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import logo from '../assets/logos/dirf_logo.PNG'
-import navigation from '../data/navigation.json'
+const navigation = [{ id: 'expertises', label: 'Expertises', href: '#services' }, { id: 'methode', label: 'Méthode', href: '#methodologie' }, { id: 'contact', label: 'Contact', href: '#contact' }]
 import '../styles/Header.css'
 
 export default function Header() {
@@ -18,7 +18,7 @@ export default function Header() {
   return (
     <header className="header" onKeyDown={handleEscape}>
       <div className="container header-content">
-        <a href="#accueil" onClick={() => setIsOpen(false)}>
+        <a className="header-brand" href="#accueil" onClick={() => setIsOpen(false)}>
           <img src={logo} alt="DIRF - Accueil" className="header-logo" />
         </a>
         <button
@@ -33,9 +33,12 @@ export default function Header() {
           {isOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
         <nav id="main-navigation" aria-label="Navigation principale" className={isOpen ? 'header-nav open' : 'header-nav'}>
-          {navigation.menu.map(({ id, label, href }) => (
+          {navigation.map(({ id, label, href }) => (
             <a key={id} href={href} onClick={() => setIsOpen(false)}>{label}</a>
           ))}
+          <a className="header-audit" href="#contact" onClick={() => setIsOpen(false)}>
+            Demander un audit
+          </a>
         </nav>
       </div>
     </header>
