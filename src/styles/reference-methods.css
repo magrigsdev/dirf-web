@@ -10,6 +10,7 @@
   gap: 1rem 3rem;
 }
 .reference-methods h2 {
+  color: #fff;
   margin: 0;
   font-size: 1rem;
   font-weight: 650;
@@ -23,7 +24,7 @@
   padding: 0;
   margin: 0;
   list-style: none;
-  color: #c1cede;
+  color: #d7e2ef;
 }
 .reference-methods li {
   font-size: 1rem;
