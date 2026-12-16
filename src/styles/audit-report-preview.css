@@ -1,0 +1,57 @@
+.audit-preview {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #dfe5ef;
+  border-radius: 24px;
+  overflow: hidden;
+  color: #0b213a;
+  box-shadow: 0 24px 60px #0b213a12;
+}
+.audit-preview-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: 1.5rem;
+}
+.audit-preview-heading h2 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.audit-preview-example {
+  padding: .3rem .7rem;
+  border-radius: 999px;
+  background: #fff1da;
+  color: #885500;
+  font-size: .875rem;
+  font-weight: 650;
+}
+.audit-preview-findings { padding: 0; margin: 0; list-style: none; }
+.audit-preview-finding {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-top: 1px solid #dfe5ef;
+}
+.audit-preview-finding h3 { margin: 0 0 .2rem; font-size: 1rem; line-height: 1.45; }
+.audit-preview-finding p { margin: 0; color: #4b5e7d; font-size: .9375rem; overflow-wrap: anywhere; }
+.audit-severity { border-radius: 9px; padding: .35rem .5rem; text-align: center; font-size: .875rem; font-weight: 650; }
+.audit-severity-critical { background: #fde3e1; color: #b51c10; }
+.audit-severity-high { background: #ffead5; color: #984800; }
+.audit-severity-medium { background: #fff4c7; color: #7a5a00; }
+.audit-severity-low { background: #e3edfc; color: #24538c; }
+.audit-preview-footer { padding: 1.25rem 1.5rem; background: #fafbfd; }
+.audit-preview-progress-label { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: .6rem; font-weight: 600; }
+.audit-preview progress { display: block; appearance: none; width: 100%; height: 9px; border: 0; border-radius: 999px; overflow: hidden; background: #e8edf4; }
+.audit-preview progress::-webkit-progress-bar { background: #e8edf4; }
+.audit-preview progress::-webkit-progress-value { background: #fa9417; }
+.audit-preview progress::-moz-progress-bar { background: #fa9417; }
+@media (max-width: 480px) {
+  .audit-preview-finding { grid-template-columns: minmax(0, 1fr); gap: .65rem; }
+  .audit-severity { justify-self: start; min-width: 6rem; }
+  .audit-preview-heading, .audit-preview-finding, .audit-preview-footer { padding: 1.1rem; }
+}

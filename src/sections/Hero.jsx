@@ -1,7 +1,6 @@
-import { hero } from '../data/hero.js'
-import ExpertiseCards from '../components/ExpertiseCards.jsx'
+import AuditReportPreview from '../components/AuditReportPreview.jsx'
 import Button from '../components/Button.jsx'
-import heroImage from '../assets/audit-web.webp'
+import { hero } from '../data/hero.js'
 import '../styles/hero.css'
 
 export default function Hero() {
@@ -9,15 +8,15 @@ export default function Hero() {
     <section id="accueil" className="hero" aria-labelledby="hero-title">
       <div className="container hero-content">
         <div className="hero-text">
-          <p className="hero-badge">{hero.badge}</p>
-          <h1 id="hero-title">{hero.title} <span>{hero.highlight}</span></h1>
+          <h1 id="hero-title">
+            Trouvez vos failles <span>avant</span> qu’un attaquant ne le fasse.
+          </h1>
           <p className="hero-description">{hero.description}</p>
-          <ExpertiseCards />
           <div className="hero-actions">
             {hero.actions.map((action) => <Button key={action.href} {...action} />)}
           </div>
         </div>
-        <img className="hero-image" src={heroImage} alt="" fetchPriority="high" />
+        <AuditReportPreview />
       </div>
     </section>
   )
