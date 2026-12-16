@@ -47,7 +47,7 @@
   color: #0b213a;
   cursor: pointer;
 }
-@media (max-width: 800px) {
+@media (max-width: 1050px) {
   .header-content { min-height: 80px; }
   .menu-toggle { display: inline-flex; }
   .header-nav {

@@ -8,9 +8,7 @@ export default function Hero() {
     <section id="accueil" className="hero" aria-labelledby="hero-title">
       <div className="container hero-content">
         <div className="hero-text">
-          <h1 id="hero-title">
-            Trouvez vos failles <span>avant</span> qu’un attaquant ne le fasse.
-          </h1>
+          <h1 id="hero-title">Identifiez vos failles. <span>Renforcez</span> votre sécurité.</h1>
           <p className="hero-description">{hero.description}</p>
           <div className="hero-actions">
             {hero.actions.map((action) => <Button key={action.href} {...action} />)}

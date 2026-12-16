@@ -1,5 +1,5 @@
 export const hero = {
-  description: 'Audit de sécurité, tests d’intrusion et suivi des corrections, dans un cadre autorisé et documenté.',
+  description: 'Évaluez la sécurité de vos applications selon les référentiels OWASP et obtenez un plan de correction priorisé, dans un cadre autorisé et documenté.',
   actions: [
     { label: 'Demander un audit', href: '#contact', variant: 'primary' },
     { label: 'Voir la méthode', href: '#methodologie', variant: 'secondary' },

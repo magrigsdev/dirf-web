@@ -1,9 +1,1 @@
-{
-  "menu": [
-    { "id": 1, "label": "Accueil", "href": "#accueil" },
-    { "id": 2, "label": "Services", "href": "#services" },
-    { "id": 3, "label": "Méthodologie", "href": "#methodologie" },
-    { "id": 4, "label": "À propos", "href": "#a-propos" },
-    { "id": 5, "label": "Contact", "href": "#contact" }
-  ]
-}
+{"menu":[{"id":"services","label":"Expertises","href":"#services"},{"id":"methodologie","label":"Méthode","href":"#methodologie"},{"id":"ressources","label":"Ressources","href":"#ressources"},{"id":"contact","label":"Contact","href":"#contact"}]}

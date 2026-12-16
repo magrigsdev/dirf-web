@@ -1,12 +1,12 @@
 :root {
-  --color-primary: #09264b;
-  --color-secondary: #ff8a00;
+  --color-primary: #0b213a;
+  --color-secondary: #fa9417;
   --color-accent-text: #a94800;
   --color-background: #fff;
-  --color-surface: #eef6ff;
+  --color-surface: #f5f7fa;
   --color-text: #152e50;
   --color-muted: #415975;
-  --color-border: #cfdef2;
+  --color-border: #dfe5ef;
   --font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   --border-radius: 12px;
   --container-width: 1440px;

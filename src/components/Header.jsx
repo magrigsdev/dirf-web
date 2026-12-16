@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import BrandLogo from './BrandLogo.jsx'
-const navigation = [{ id: 'expertises', label: 'Expertises', href: '#services' }, { id: 'methode', label: 'Méthode', href: '#methodologie' }, { id: 'contact', label: 'Contact', href: '#contact' }]
+import navigation from '../data/navigation.json'
 import '../styles/Header.css'
 
 export default function Header() {
@@ -33,7 +33,7 @@ export default function Header() {
           {isOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
         <nav id="main-navigation" aria-label="Navigation principale" className={isOpen ? 'header-nav open' : 'header-nav'}>
-          {navigation.map(({ id, label, href }) => (
+          {navigation.menu.map(({ id, label, href }) => (
             <a key={id} href={href} onClick={() => setIsOpen(false)}>{label}</a>
           ))}
           <a className="header-audit" href="#contact" onClick={() => setIsOpen(false)}>
