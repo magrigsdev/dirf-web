@@ -6,6 +6,7 @@ import Services from '../sections/Services.jsx'
 import Methodology from '../sections/Methodology.jsx'
 import About from '../sections/About.jsx'
 import Contact from '../sections/Contact.jsx'
+import ContactBanner from '../sections/ContactBanner.jsx'
 import Footer from './Footer.jsx'
 
 export default function Home() {
@@ -20,6 +21,7 @@ export default function Home() {
         <Clients />
         <Methodology />
         <About />
+        <ContactBanner />
         <Contact />
       </main>
       <Footer />
