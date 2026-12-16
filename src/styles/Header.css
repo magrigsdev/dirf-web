@@ -12,21 +12,7 @@
   min-height: 100px;
   gap: 2rem;
 }
-.header-brand {
-  display: block;
-  flex-shrink: 0;
-  width: 150px;
-  height: 56px;
-  overflow: hidden;
-  position: relative;
-}
-.header-logo {
-  position: absolute;
-  width: 278px;
-  max-width: none;
-  left: -64px;
-  top: -44px;
-}
+.header-brand { display: block; flex-shrink: 0; }
 .header-nav {
   display: flex;
   align-items: center;

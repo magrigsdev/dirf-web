@@ -1,7 +1,8 @@
 .footer {
   padding: 2rem 0;
-  color: #fff;
-  background: var(--color-primary);
+  color: #4b5e7d;
+  background: #fff;
+  border-top: 1px solid #dfe5ef;
 }
 
 .footer-content,
@@ -13,3 +14,6 @@
 
 .footer-content { justify-content: space-between; }
 .footer a:hover { text-decoration: underline; }
+
+.footer-content { align-items: center; }
+.footer :focus-visible { outline-color: #1767b3; }

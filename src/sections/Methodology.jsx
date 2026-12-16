@@ -1,13 +1,14 @@
 import { methodology } from '../data/methodology.js'
+import '../styles/methodology.css'
 
 export default function Methodology() {
   return (
-    <section id="methodologie" className="section-tint" aria-labelledby="methodology-title">
+    <section id="methodologie" className="methodology" aria-labelledby="methodology-title">
       <div className="container">
-        <h2 id="methodology-title">Notre méthodologie</h2>
-        <ol className="section-grid method-steps">
+        <h2 id="methodology-title">De l’évaluation à la correction</h2>
+        <ol className="methodology-steps">
           {methodology.map(({ title, description }) => (
-            <li className="section-card" key={title}>
+            <li key={title}>
               <h3>{title}</h3>
               <p>{description}</p>
             </li>

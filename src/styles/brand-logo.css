@@ -1,0 +1,16 @@
+.brand-logo {
+  display: block;
+  width: 150px;
+  height: 54px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+.brand-logo img {
+  position: absolute;
+  width: 277px;
+  max-width: none;
+  height: auto;
+  left: -64px;
+  top: -45px;
+}

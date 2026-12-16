@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { Menu, X } from 'lucide-react'
-import logo from '../assets/logos/dirf_logo.PNG'
+import BrandLogo from './BrandLogo.jsx'
 const navigation = [{ id: 'expertises', label: 'Expertises', href: '#services' }, { id: 'methode', label: 'Méthode', href: '#methodologie' }, { id: 'contact', label: 'Contact', href: '#contact' }]
 import '../styles/Header.css'
 
@@ -18,8 +18,8 @@ export default function Header() {
   return (
     <header className="header" onKeyDown={handleEscape}>
       <div className="container header-content">
-        <a className="header-brand" href="#accueil" onClick={() => setIsOpen(false)}>
-          <img src={logo} alt="DIRF - Accueil" className="header-logo" />
+        <a className="header-brand" href="#accueil" aria-label="DIRF · Accueil" onClick={() => setIsOpen(false)}>
+          <BrandLogo />
         </a>
         <button
           ref={toggle}
