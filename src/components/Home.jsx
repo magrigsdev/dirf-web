@@ -1,4 +1,5 @@
 import Header from './Header.jsx'
+import ReferenceMethods from './ReferenceMethods.jsx'
 import Hero from '../sections/Hero.jsx'
 import Services from '../sections/Services.jsx'
 import Methodology from '../sections/Methodology.jsx'
@@ -13,6 +14,7 @@ export default function Home() {
       <Header />
       <main id="contenu" tabIndex={-1}>
         <Hero />
+        <ReferenceMethods />
         <Services />
         <Methodology />
         <About />
